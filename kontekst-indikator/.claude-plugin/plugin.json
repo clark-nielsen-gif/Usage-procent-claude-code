@@ -1,0 +1,1 @@
+{ "name": "kontekst-indikator", "version": "0.1.0", "license": "MIT", "description": "Lille indikator der viser hvor stor samtalen er og hvornår du bør starte en ny", "types": "./types/index.d.ts" }
