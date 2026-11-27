@@ -1,0 +1,5 @@
+{
+  "name": "usage-procent",
+  "owner": { "name": "clark-nielsen-gif" },
+  "plugins": [{ "name": "kontekst-indikator", "source": "./kontekst-indikator" }]
+}
